@@ -2,7 +2,7 @@
 
 EN:
 
-CleanRecorder is a minimalist, functional, and high-quality close-source voice recorder, created by enthusiast TLC zekapro509.
+CleanRecorder is a minimalist, functional, and high-quality closed-source voice recorder, created by enthusiast TLC zekapro509.
 
 RU:
 
