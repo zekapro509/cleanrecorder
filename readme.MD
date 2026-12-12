@@ -8,6 +8,6 @@ RU:
 
 CleanRecorder - минималистичный, функциональный, и качественный диктофон с закрытым исходным кодом, созданный энтузиастом TLC zekapro509.
 
-Download: check files this repository
+Download: https://github.com/zekapro509/cleanrecorder/blob/main/cleanrecorder.apk
 
 </div>
